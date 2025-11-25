@@ -122,6 +122,85 @@ h2.section-title {
   font-size: 2.3rem;
 }
 
+/* ----------- NAVBAR RESPONSIVE ----------- */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+/* Hide menu initially on small screens */
+.menu-toggle {
+  display: none;
+  font-size: 2rem;
+  color: white;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  nav {
+    padding: 15px 20px;
+  }
+
+  nav ul {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: rgba(0, 0, 0, 0.8);
+    flex-direction: column;
+    width: 200px;
+    padding: 20px;
+    display: none; /* hide initially */
+    border-radius: 5px;
+  }
+
+  nav ul.show {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+
+/* ----------- HERO SECTION RESPONSIVE ----------- */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 150px 10%;
+  min-height: 100vh;
+  color: black;
+}
+
+@media screen and (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    padding: 80px 5%;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero h3 {
+    font-size: 1.5rem;
+  }
+
+  .hero p {
+    font-size: 1.1rem;
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .hero img {
+    width: 200px;
+    margin-top: 20px;
+  }
+}
+
+
 /* ----------- ABOUT ----------- */
 .about {
   display: flex;

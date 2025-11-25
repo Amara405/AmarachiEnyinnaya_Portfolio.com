@@ -1,3 +1,8 @@
+function toggleMenu() {
+  const nav = document.getElementById('nav-links');
+  nav.classList.toggle('show');
+}
+
 const typewriterElement = document.getElementById("typewriter");
 
 const texts = [
